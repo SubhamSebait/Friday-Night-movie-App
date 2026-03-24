@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search – F Nights</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="fnav">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" style="text-decoration:none;">
+          <span class="brand-f">F</span><span class="brand-nights">NIGHTS</span>
+        </a>
+      </div>
+      <div class="nav-tabs">
+        <a href="index.html" class="tab">🎬 Movies</a>
+        <a href="upcoming.html" class="tab">🔮 Upcoming + Predict</a>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Search titles…" />
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+      <a href="index.html" class="back-btn">← Back</a>
+      <div>
+        <h2 id="pageTitle">Search Results</h2>
+        <p id="pageSubtitle">Loading…</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="movieContainer" class="movie-grid"></div>
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+    <p>Searching…</p>
+  </div>
+
+  <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,813 @@
+{
+  "titles": [
+    {
+      "id": "tt4574334",
+      "type": "tvSeries",
+      "primaryTitle": "Stranger Things",
+      "originalTitle": "Stranger Things",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNjRiMTA4NWUtNmE0ZC00NGM0LWJhMDUtZWIzMDM5ZDIzNTg3XkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      "startYear": 2016,
+      "endYear": 2025,
+      "runtimeSeconds": 3600,
+      "genres": ["Drama", "Fantasy", "Horror", "Mystery", "Sci-Fi", "Thriller"],
+      "rating": { "aggregateRating": 8.6, "voteCount": 1534792 },
+      "plot": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries."
+    },
+    {
+      "id": "tt22202452",
+      "type": "tvSeries",
+      "primaryTitle": "Pluribus",
+      "originalTitle": "Pluribus",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BOWNlM2E1MDMtYmI5MS00NDQ1LWI3NTctM2VlNjQ5OTAxYTNmXkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 3600,
+      "genres": ["Drama", "Sci-Fi"],
+      "rating": { "aggregateRating": 8.4, "voteCount": 44596 },
+      "plot": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the few immune, must uncover what's really going on - and save humanity from its own bliss."
+    },
+    {
+      "id": "tt16280546",
+      "type": "tvSeries",
+      "primaryTitle": "The Abandons",
+      "originalTitle": "The Abandons",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNDllYzk2MWYtN2RmMi00YjJlLWI0OTMtODVhZThkOWQzMjQwXkEyXkFqcGc@._V1_.jpg",
+        "width": 1200,
+        "height": 1776
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 2700,
+      "genres": ["Drama", "Western"],
+      "rating": { "aggregateRating": 6.1, "voteCount": 2636 },
+      "plot": "When a corrupt force of wealth and power covets the lands of a group of diverse and atypical families and tries to drive them out, they must pursue their Manifest Destiny."
+    },
+    {
+      "id": "tt30446847",
+      "type": "movie",
+      "primaryTitle": "Jay Kelly",
+      "originalTitle": "Jay Kelly",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMWRlNDM1NjktZDkyYi00Zjk0LWE5MTQtNWEyNzMwODY1Njc5XkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 7920,
+      "genres": ["Comedy", "Drama"],
+      "rating": { "aggregateRating": 6.6, "voteCount": 9786 },
+      "plot": "Famous movie actor Jay Kelly embarks on a journey of self-discovery, confronting his past and present with his devoted manager Ron. Poignant and humor-filled, pitched at the intersection of regrets and glories."
+    },
+    {
+      "id": "tt30274401",
+      "type": "movie",
+      "primaryTitle": "Five Nights at Freddy's 2",
+      "originalTitle": "Five Nights at Freddy's 2",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZmQ3NmIxNTgtYjFiNS00NzliLWI0YzAtZDkxY2E0YWIxZDEwXkEyXkFqcGc@._V1_.jpg",
+        "width": 1579,
+        "height": 2500
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6240,
+      "genres": ["Horror", "Mystery", "Thriller"],
+      "rating": { "aggregateRating": 5.7, "voteCount": 10237 },
+      "plot": "One year after the supernatural nightmare at Freddy Fazbear's Pizza, Abby runs away to reconnect with her animatronic friends, uncovering dark secrets about the true origins of Freddy's and unleashing a horror hidden for decades."
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "primaryTitle": "Dhurandhar",
+      "originalTitle": "Dhurandhar",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMzFiNTVkZjYtM2I3Yi00MGNjLWEyYTAtMGViNGExZmMzMGMzXkEyXkFqcGc@._V1_.jpg",
+        "width": 1600,
+        "height": 2000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 12720,
+      "genres": ["Action", "Adventure", "Crime", "Drama", "Thriller"],
+      "rating": { "aggregateRating": 8.2, "voteCount": 52476 },
+      "plot": "Dhurandhar is a star-studded saga inspired by incredible true events set in the gritty criminal vein of underworld with a backdrop of Indian patriotism, featuring action sequences, Shakespearean betrayals, and tradecrafts of espionage"
+    },
+    {
+      "id": "tt26443597",
+      "type": "movie",
+      "primaryTitle": "Zootopia 2",
+      "originalTitle": "Zootopia 2",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYjg1Mjc3MjQtMTZjNy00YWVlLWFhMWEtMWI3ZTgxYjJmNmRlXkEyXkFqcGc@._V1_.jpg",
+        "width": 1086,
+        "height": 1610
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6480,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Family",
+        "Mystery"
+      ],
+      "rating": { "aggregateRating": 7.7, "voteCount": 24310 },
+      "plot": "Brave rabbit cop Judy Hopps and her friend, the fox Nick Wilde, team up again to crack a new case, the most perilous and intricate of their careers."
+    },
+    {
+      "id": "tt19244304",
+      "type": "tvSeries",
+      "primaryTitle": "IT: Welcome to Derry",
+      "originalTitle": "IT: Welcome to Derry",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZWE0ZWM1MjUtNmYzYS00NzU3LTkxYmQtNmI3NTc0ZTY1NmVlXkEyXkFqcGc@._V1_.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 3600,
+      "genres": ["Fantasy", "Horror"],
+      "rating": { "aggregateRating": 7.8, "voteCount": 29913 },
+      "plot": "In 1962, a couple with their son move to Derry, Maine just as a young boy disappears. With their arrival, very bad things begin to happen in the town."
+    },
+    {
+      "id": "tt35495073",
+      "type": "tvSeries",
+      "primaryTitle": "Heated Rivalry",
+      "originalTitle": "Heated Rivalry",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYzYwNTk5ODYtOGVmYS00Zjc4LTk5ZDYtMTM4ODQyN2Q0MTVkXkEyXkFqcGc@._V1_.jpg",
+        "width": 1320,
+        "height": 1634
+      },
+      "startYear": 2025,
+      "genres": ["Drama", "Romance", "Sport"],
+      "rating": { "aggregateRating": 8.6, "voteCount": 4436 },
+      "plot": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport's expectations."
+    },
+    {
+      "id": "tt31974367",
+      "type": "tvMiniSeries",
+      "primaryTitle": "The Beast in Me",
+      "originalTitle": "The Beast in Me",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZDI5MzdkMzktMjcxYi00OTcyLTljMWEtYzg2NTA5OTcwYTJkXkEyXkFqcGc@._V1_.jpg",
+        "width": 1500,
+        "height": 2224
+      },
+      "startYear": 2025,
+      "endYear": 2025,
+      "runtimeSeconds": 3000,
+      "genres": ["Drama", "Mystery", "Thriller"],
+      "rating": { "aggregateRating": 7.5, "voteCount": 30659 },
+      "plot": "Author Aggie Wiggs, grieving the loss of her son, finds new purpose unraveling the mystery behind neighbor Nile Jarvis' vanished wife and his suspicious dealings."
+    },
+    {
+      "id": "tt31998881",
+      "type": "movie",
+      "primaryTitle": "Oh. What. Fun.",
+      "originalTitle": "Oh. What. Fun.",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNmM2ZDYxNWItMDBlNS00ZWE0LWI5NTctMGY0NDBhMjA1OWMwXkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6420,
+      "genres": ["Comedy"],
+      "rating": { "aggregateRating": 5.3, "voteCount": 4700 },
+      "plot": "Claire plans a special Christmas, but is forgotten by her family. When they realize that she's missing, their holiday is at risk until she returns to give them the celebration they deserve."
+    },
+    {
+      "id": "tt29921437",
+      "type": "tvMiniSeries",
+      "primaryTitle": "Spartacus: House of Ashur",
+      "originalTitle": "Spartacus: House of Ashur",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZWQ1NDUwYjEtYTYzYS00YTc3LTgzOTEtZTM0ZDhhMGM3ODAwXkEyXkFqcGc@._V1_.jpg",
+        "width": 1200,
+        "height": 1800
+      },
+      "startYear": 2025,
+      "genres": ["Action", "Drama"],
+      "rating": { "aggregateRating": 5.6, "voteCount": 1520 },
+      "plot": "In a world where he survived the events of Spartacus (2010), Ashur clawed his way to power, owning the same ludus that once owned him. Allying with a fierce gladiatrix, Ashur ignites a new kind of spectacle that offends the elite."
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "primaryTitle": "One Battle After Another",
+      "originalTitle": "One Battle After Another",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 9660,
+      "genres": ["Action", "Crime", "Drama", "Thriller"],
+      "rating": { "aggregateRating": 7.9, "voteCount": 193668 },
+      "plot": "When their evil enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own."
+    },
+    {
+      "id": "tt14186672",
+      "type": "tvSeries",
+      "primaryTitle": "Landman",
+      "originalTitle": "Landman",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNTQ1MzI1ZWYtNWMxMC00NmU4LTlmMjItZjY1NWMyYTdjMjM4XkEyXkFqcGc@._V1_.jpg",
+        "width": 2700,
+        "height": 4000
+      },
+      "startYear": 2024,
+      "genres": ["Drama"],
+      "rating": { "aggregateRating": 8.2, "voteCount": 80425 },
+      "plot": "A modern-day tale of fortune seeking in the world of West Texas oil rigs."
+    },
+    {
+      "id": "tt1312221",
+      "type": "movie",
+      "primaryTitle": "Frankenstein",
+      "originalTitle": "Frankenstein",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYzYzNDYxMTQtMTU4OS00MTdlLThhMTQtZjI4NGJmMTZmNmRiXkEyXkFqcGc@._V1_.jpg",
+        "width": 1012,
+        "height": 1500
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 8940,
+      "genres": ["Drama", "Fantasy", "Horror", "Sci-Fi"],
+      "rating": { "aggregateRating": 7.5, "voteCount": 179701 },
+      "plot": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation."
+    },
+    {
+      "id": "tt29768334",
+      "type": "movie",
+      "primaryTitle": "Train Dreams",
+      "originalTitle": "Train Dreams",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZDkzNzkyNTktYzNhMi00YjhiLWI5YmUtZjliMTY0ZDc5NmMyXkEyXkFqcGc@._V1_.jpg",
+        "width": 1500,
+        "height": 2222
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6120,
+      "genres": ["Drama"],
+      "rating": { "aggregateRating": 7.6, "voteCount": 24690 },
+      "plot": "Based on Denis Johnson's beloved novella, Train Dreams is the moving portrait of Robert Grainier, a logger and railroad worker who leads a life of unexpected depth and beauty in the rapidly-changing America of the early 20th Century."
+    },
+    {
+      "id": "tt35219851",
+      "type": "movie",
+      "primaryTitle": "My Secret Santa",
+      "originalTitle": "My Secret Santa",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNDhiZDFhNzItY2FlYS00NTg4LThhOTAtYWIyMzNkNjZmYmQyXkEyXkFqcGc@._V1_.jpg",
+        "width": 1500,
+        "height": 2222
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 5400,
+      "rating": { "aggregateRating": 5.7, "voteCount": 3124 },
+      "plot": "Taylor disguises as Santa at a resort to fund her daughter's ski lessons. Working with the charming manager Matthew, she finds holiday cheer and a chance at love amidst challenges."
+    },
+    {
+      "id": "tt12300742",
+      "type": "movie",
+      "primaryTitle": "Bugonia",
+      "originalTitle": "Bugonia",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzIzNWQxMjEtZmQ3MS00OTk2LWFlZjktZDUyYWRkM2M3NWVlXkEyXkFqcGc@._V1_.jpg",
+        "width": 8268,
+        "height": 11811
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 7080,
+      "genres": ["Comedy", "Crime", "Sci-Fi"],
+      "rating": { "aggregateRating": 7.5, "voteCount": 63814 },
+      "plot": "Two conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+    },
+    {
+      "id": "tt27497448",
+      "type": "tvSeries",
+      "primaryTitle": "A Knight of the Seven Kingdoms",
+      "originalTitle": "A Knight of the Seven Kingdoms",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNGUxNDM5OTEtZWRiYi00OWI1LTgxOTctYzljYTJmMjlkY2Y4XkEyXkFqcGc@._V1_.jpg",
+        "width": 1536,
+        "height": 1920
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 3600,
+      "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+      "plot": "A century before GOT, Ser Duncan the Tall, and his squire, Egg, wandered through Westeros while the Targaryen dynasty ruled the Iron Throne, and dragons were still remembered. Great destinies and enemies await the incomparable friends."
+    },
+    {
+      "id": "tt9603208",
+      "type": "movie",
+      "primaryTitle": "Mission: Impossible - The Final Reckoning",
+      "originalTitle": "Mission: Impossible - The Final Reckoning",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+        "width": 2025,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 10140,
+      "genres": ["Action", "Adventure", "Thriller"],
+      "rating": { "aggregateRating": 7.2, "voteCount": 190285 },
+      "plot": "Hunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
+    },
+    {
+      "id": "tt31227572",
+      "type": "movie",
+      "primaryTitle": "Predator: Badlands",
+      "originalTitle": "Predator: Badlands",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNTdjZGUxMTItNjRkNS00N2VhLWE4MjMtMjVhODMwMGIxNjUwXkEyXkFqcGc@._V1_.jpg",
+        "width": 2025,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6420,
+      "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+      "rating": { "aggregateRating": 7.4, "voteCount": 53113 },
+      "plot": "A young Predator outcast from his clan finds an unlikely ally on his journey in search of the ultimate adversary."
+    },
+    {
+      "id": "tt14364480",
+      "type": "movie",
+      "primaryTitle": "Wake Up Dead Man: A Knives Out Mystery",
+      "originalTitle": "Wake Up Dead Man: A Knives Out Mystery",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzcxNjQxYWEtZTRlMy00ZDFmLTk1MGMtZGYwZjUxNjMzM2M2XkEyXkFqcGc@._V1_.jpg",
+        "width": 1013,
+        "height": 1500
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 8640,
+      "genres": ["Comedy", "Crime", "Drama", "Mystery", "Thriller"],
+      "rating": { "aggregateRating": 7.9, "voteCount": 5148 },
+      "plot": "Benoit Blanc returns for his most dangerous case yet."
+    },
+    {
+      "id": "tt0944947",
+      "type": "tvSeries",
+      "primaryTitle": "Game of Thrones",
+      "originalTitle": "Game of Thrones",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMTNhMDJmNmYtNDQ5OS00ODdlLWE0ZDAtZTgyYTIwNDY3OTU3XkEyXkFqcGc@._V1_.jpg",
+        "width": 550,
+        "height": 824
+      },
+      "startYear": 2011,
+      "endYear": 2019,
+      "runtimeSeconds": 3600,
+      "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+      "rating": { "aggregateRating": 9.2, "voteCount": 2509436 },
+      "plot": "Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia."
+    },
+    {
+      "id": "tt29567915",
+      "type": "movie",
+      "primaryTitle": "Nuremberg",
+      "originalTitle": "Nuremberg",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMWUzODNkYWUtMmMzOC00NzZjLTlkMTctOTkwM2I2ZWI1MTlmXkEyXkFqcGc@._V1_.jpg",
+        "width": 1934,
+        "height": 2866
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 8880,
+      "genres": ["Biography", "Drama", "History", "Thriller", "War"],
+      "rating": { "aggregateRating": 7.6, "voteCount": 16928 },
+      "plot": "A WWII psychiatrist evaluates Nazi leaders before the Nuremberg trials, growing increasingly obsessed with understanding evil as he forms a disturbing bond with Hermann Göring."
+    },
+    {
+      "id": "tt0099785",
+      "type": "movie",
+      "primaryTitle": "Home Alone",
+      "originalTitle": "Home Alone",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc@._V1_.jpg",
+        "width": 1335,
+        "height": 1985
+      },
+      "startYear": 1990,
+      "runtimeSeconds": 6180,
+      "genres": ["Comedy", "Family"],
+      "rating": { "aggregateRating": 7.7, "voteCount": 716896 },
+      "plot": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
+    },
+    {
+      "id": "tt31314751",
+      "type": "tvMiniSeries",
+      "primaryTitle": "All Her Fault",
+      "originalTitle": "All Her Fault",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzQ4NDQ5MmMtNWEwOC00M2U1LTgzN2EtYjI5ODkzZTlmZDJiXkEyXkFqcGc@._V1_.jpg",
+        "width": 645,
+        "height": 955
+      },
+      "startYear": 2025,
+      "endYear": 2025,
+      "runtimeSeconds": 24720,
+      "genres": ["Drama"],
+      "rating": { "aggregateRating": 7.6, "voteCount": 16089 },
+      "plot": "A mom must find out who kidnapped her son during after a play date at the park."
+    },
+    {
+      "id": "tt1757678",
+      "type": "movie",
+      "primaryTitle": "Avatar: Fire and Ash",
+      "originalTitle": "Avatar: Fire and Ash",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZDYxY2I1OGMtN2Y4MS00ZmU1LTgyNDAtODA0MzAyYjI0N2Y2XkEyXkFqcGc@._V1_.jpg",
+        "width": 1086,
+        "height": 1609
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 11700,
+      "genres": ["Action", "Adventure", "Fantasy", "Sci-Fi", "Thriller"],
+      "plot": "Jake and Neytiri's family grapples with grief after Neteyam's death, encountering a new, aggressive Na'vi tribe, the Ash People, who are led by the fiery Varang, as the conflict on Pandora escalates and a new moral focus emerges."
+    },
+    {
+      "id": "tt24852126",
+      "type": "movie",
+      "primaryTitle": "Jingle Bell Heist",
+      "originalTitle": "Jingle Bell Heist",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BM2JiNjdiN2QtNjlmMS00NzExLTlmZTEtOTVmNzNmYzhmZTc3XkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 5760,
+      "genres": ["Comedy", "Crime", "Romance"],
+      "rating": { "aggregateRating": 5.7, "voteCount": 7090 },
+      "plot": "At the height of the holiday season, two strangers team up to rob one of London's most famous department stores while accidentally falling in love."
+    },
+    {
+      "id": "tt14905854",
+      "type": "movie",
+      "primaryTitle": "Hamnet",
+      "originalTitle": "Hamnet",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMDQ5ZmY0OWYtOTYzZi00Mzg5LWE3N2EtMjYwZTAzZmJhYjkyXkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1600
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 7500,
+      "genres": ["Biography", "Drama", "History"],
+      "rating": { "aggregateRating": 8.2, "voteCount": 4307 },
+      "plot": "After losing their son Hamnet to plague, Agnes and William Shakespeare grapple with grief in 16th-century England. A healer, Agnes must find strength to care for her surviving children while processing her devastating loss."
+    },
+    {
+      "id": "tt6794990",
+      "type": "tvSeries",
+      "primaryTitle": "Absentia",
+      "originalTitle": "Absentia",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzIyZGEzNWItMmViMC00YWQwLWFiMDItYzgyM2E1ZmYxNjRmXkEyXkFqcGc@._V1_.jpg",
+        "width": 1013,
+        "height": 1500
+      },
+      "startYear": 2017,
+      "endYear": 2020,
+      "runtimeSeconds": 3600,
+      "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+      "rating": { "aggregateRating": 7.2, "voteCount": 21126 },
+      "plot": "After being declared dead in absentia, an FBI agent must reclaim her family, identity and innocence when she finds herself the prime suspect in a string of murders."
+    },
+    {
+      "id": "tt19847976",
+      "type": "movie",
+      "primaryTitle": "Wicked: For Good",
+      "originalTitle": "Wicked: For Good",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzRhNTE4ZTYtNTM0Mi00MzU3LTk4MTktYWE3MzQ2NTU0MDNlXkEyXkFqcGc@._V1_.jpg",
+        "width": 1579,
+        "height": 2500
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 8220,
+      "genres": ["Family", "Fantasy", "Musical", "Romance"],
+      "rating": { "aggregateRating": 7, "voteCount": 34981 },
+      "plot": "Elphaba, the future Wicked Witch of the West and her relationship with Glinda, the Good Witch of the North. The second of a two-part feature film adaptation of the Broadway musical."
+    },
+    {
+      "id": "tt26670955",
+      "type": "tvSeries",
+      "primaryTitle": "A Man on the Inside",
+      "originalTitle": "A Man on the Inside",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMGZiMTFjZDUtYWI1MS00YjFkLWFhMGUtZTdkY2YxY2M2MzJkXkEyXkFqcGc@._V1_.jpg",
+        "width": 1500,
+        "height": 2222
+      },
+      "startYear": 2024,
+      "runtimeSeconds": 1800,
+      "genres": ["Comedy", "Crime"],
+      "rating": { "aggregateRating": 7.6, "voteCount": 40845 },
+      "plot": "Charles, a retired man, gets a new lease on life when he answers an ad from a private investigator and becomes a mole in a secret investigation in a nursing home."
+    },
+    {
+      "id": "tt5626028",
+      "type": "tvSeries",
+      "primaryTitle": "My Hero Academia",
+      "originalTitle": "Boku no Hîrô Akademia",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BY2QzODA5OTQtYWJlNi00ZjIzLThhNTItMDMwODhlYzYzMjA2XkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2016,
+      "runtimeSeconds": 1440,
+      "genres": ["Animation", "Action", "Adventure", "Fantasy", "Sci-Fi"],
+      "rating": { "aggregateRating": 8.2, "voteCount": 109382 },
+      "plot": "A superhero-admiring boy enrolls in a prestigious hero academy and learns what it really means to be a hero, after the strongest superhero grants him his own powers."
+    },
+    {
+      "id": "tt28142095",
+      "type": "movie",
+      "primaryTitle": "Tere Ishk Mein",
+      "originalTitle": "Tere Ishk Mein",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BOGRjMzM1ZmUtMjk0Yi00NzA0LTk3ZWYtZWM3MWY3M2EwMjBhXkEyXkFqcGc@._V1_.jpg",
+        "width": 2400,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 10020,
+      "genres": ["Action", "Drama", "Musical", "Romance"],
+      "rating": { "aggregateRating": 7.9, "voteCount": 23371 },
+      "plot": "Shankar and Mukti's intense love story unfolds against the backdrop of Benaras, exploring surrender and transformation through an all-consuming romance that heals, hurts, and changes them."
+    },
+    {
+      "id": "tt0903747",
+      "type": "tvSeries",
+      "primaryTitle": "Breaking Bad",
+      "originalTitle": "Breaking Bad",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2008,
+      "endYear": 2013,
+      "runtimeSeconds": 2700,
+      "genres": ["Crime", "Drama", "Thriller"],
+      "rating": { "aggregateRating": 9.5, "voteCount": 2439173 },
+      "plot": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future."
+    },
+    {
+      "id": "tt12637874",
+      "type": "tvSeries",
+      "primaryTitle": "Fallout",
+      "originalTitle": "Fallout",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYzE1MTZmY2ItMTgxNi00OGU5LTk4NTItMmY2ODFhYzhjZjRkXkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1920
+      },
+      "startYear": 2024,
+      "runtimeSeconds": 3600,
+      "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+      "rating": { "aggregateRating": 8.3, "voteCount": 349732 },
+      "plot": "In a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
+    },
+    {
+      "id": "tt32132630",
+      "type": "tvSeries",
+      "primaryTitle": "Down Cemetery Road",
+      "originalTitle": "Down Cemetery Road",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYmU0NjhmNWYtNWFjYS00ZTU1LWFmODMtYTdiODM2MGFlOTEyXkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "genres": ["Thriller"],
+      "rating": { "aggregateRating": 7.1, "voteCount": 4608 },
+      "plot": "Sarah Trafford obsessively searches for a missing neighbour girl after an explosion. Aided by PI Zoë Boehm, they uncover a conspiracy involving the presumed dead still living and living dying, embroiling them in a complex web."
+    },
+    {
+      "id": "tt26862142",
+      "type": "tvSeries",
+      "primaryTitle": "The Last Frontier",
+      "originalTitle": "The Last Frontier",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMmU1ZDg2MmEtNDY1OC00MDA1LWI3YTAtYzI0NGI4MTg1OTRkXkEyXkFqcGc@._V1_.jpg",
+        "width": 2000,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "genres": ["Action", "Drama", "Thriller"],
+      "rating": { "aggregateRating": 6.8, "voteCount": 10653 },
+      "plot": "Follows Frank Remnick, a U.S. Marshal in charge of the quiet and weathered barrens of Alaska, as he needs to deal with a prison transport plane crash full of violent inmates inside his jurisdiction."
+    },
+    {
+      "id": "tt29232158",
+      "type": "movie",
+      "primaryTitle": "Troll 2",
+      "originalTitle": "Troll 2",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzQ5ZjcwZTktMWEyMi00MmE4LWFhZmItOGE5MGI0MGRhNWI1XkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1920
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6300,
+      "genres": ["Action", "Adventure", "Drama", "Fantasy", "Thriller"],
+      "rating": { "aggregateRating": 5.4, "voteCount": 6240 },
+      "plot": "Nora, Andreas and Captain Kris leap back into action when a dangerous new troll awakes - and this time they'll need more help to take it down."
+    },
+    {
+      "id": "tt4712810",
+      "type": "movie",
+      "primaryTitle": "Now You See Me: Now You Don't",
+      "originalTitle": "Now You See Me: Now You Don't",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYmZmZDc1Y2EtMmU2MS00NmMzLTllZmYtNjlkODFkNjZlOGE0XkEyXkFqcGc@._V1_.jpg",
+        "width": 2025,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6780,
+      "genres": ["Crime", "Thriller"],
+      "rating": { "aggregateRating": 6.2, "voteCount": 19726 },
+      "plot": "A diamond heist reunites retired Horsemen illusionists with new performers Greenblatt, Smith and Sessa as they target dangerous criminals."
+    },
+    {
+      "id": "tt4589218",
+      "type": "movie",
+      "primaryTitle": "Five Nights at Freddy's",
+      "originalTitle": "Five Nights at Freddy's",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzFkMDE2ZmEtOWMwNy00MWM2LThlNjMtZWQzNWY5MTJjZjcxXkEyXkFqcGc@._V1_.jpg",
+        "width": 3158,
+        "height": 5000
+      },
+      "startYear": 2023,
+      "runtimeSeconds": 6540,
+      "genres": ["Horror", "Mystery", "Thriller"],
+      "rating": { "aggregateRating": 5.4, "voteCount": 126753 },
+      "plot": "A troubled security guard begins working at Freddy Fazbear's Pizza. During his five nights on the job, he realizes that something is wrong with the pizzeria and pretty soon finds the truth about its animatronics."
+    },
+    {
+      "id": "tt1493274",
+      "type": "movie",
+      "primaryTitle": "Caught Stealing",
+      "originalTitle": "Caught Stealing",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYTk0YTIyYmMtMTJjOC00NmNiLTkxMTktYTU0ZDFhNjJlMTJiXkEyXkFqcGc@._V1_.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6420,
+      "genres": ["Action", "Comedy", "Crime", "Thriller"],
+      "rating": { "aggregateRating": 6.9, "voteCount": 53177 },
+      "plot": "Burned-out ex-baseball player Hank Thompson unexpectedly finds himself embroiled in a dangerous struggle for survival amidst the criminal underbelly of 1990s New York City, forced to navigate a treacherous underworld he never imagined."
+    },
+    {
+      "id": "tt0097958",
+      "type": "movie",
+      "primaryTitle": "National Lampoon's Christmas Vacation",
+      "originalTitle": "National Lampoon's Christmas Vacation",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BZDgxYzI2YWItNmUyNS00ZWE4LWEzZDctYTk1M2VkYjhkOWVmXkEyXkFqcGc@._V1_.jpg",
+        "width": 1944,
+        "height": 2905
+      },
+      "startYear": 1989,
+      "runtimeSeconds": 5820,
+      "genres": ["Comedy"],
+      "rating": { "aggregateRating": 7.5, "voteCount": 239573 },
+      "plot": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster."
+    },
+    {
+      "id": "tt24950660",
+      "type": "movie",
+      "primaryTitle": "Eternity",
+      "originalTitle": "Eternity",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNzlmZTNiOTAtNzhlOC00ZTA1LWJhNTgtMDQ4YmY4NWIyNTA4XkEyXkFqcGc@._V1_.jpg",
+        "width": 1923,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 6840,
+      "genres": ["Comedy", "Drama", "Fantasy", "Romance"],
+      "rating": { "aggregateRating": 7.3, "voteCount": 10311 },
+      "plot": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive."
+    },
+    {
+      "id": "tt33473000",
+      "type": "tvMiniSeries",
+      "primaryTitle": "Sean Combs: The Reckoning",
+      "originalTitle": "Sean Combs: The Reckoning",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYWUzNGQ0MDItNmJkMy00NWRlLWFmYzktZTM5YTZkY2JlMGE2XkEyXkFqcGc@._V1_.jpg",
+        "width": 1200,
+        "height": 1778
+      },
+      "startYear": 2025,
+      "endYear": 2025,
+      "runtimeSeconds": 14520,
+      "genres": ["Documentary", "Crime"],
+      "rating": { "aggregateRating": 7.6, "voteCount": 3550 },
+      "plot": "A revealing look at Sean Combs' journey from music mogul to controversial figure, featuring footage and insider accounts that expose both his groundbreaking success with Bad Boy Entertainment and the troubling shadows behind his empire."
+    },
+    {
+      "id": "tt0170016",
+      "type": "movie",
+      "primaryTitle": "How the Grinch Stole Christmas",
+      "originalTitle": "How the Grinch Stole Christmas",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNDAwMjFhYTEtNzYyMS00YmY2LTg3MGEtZTRkNWNiMDI4MDRkXkEyXkFqcGc@._V1_.jpg",
+        "width": 675,
+        "height": 1000
+      },
+      "startYear": 2000,
+      "runtimeSeconds": 6240,
+      "genres": ["Comedy", "Family", "Fantasy"],
+      "rating": { "aggregateRating": 6.4, "voteCount": 320281 },
+      "plot": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town."
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "primaryTitle": "Love Actually",
+      "originalTitle": "Love Actually",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_.jpg",
+        "width": 1215,
+        "height": 1725
+      },
+      "startYear": 2003,
+      "runtimeSeconds": 8100,
+      "genres": ["Comedy", "Drama", "Romance"],
+      "rating": { "aggregateRating": 7.5, "voteCount": 566885 },
+      "plot": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England."
+    },
+    {
+      "id": "tt32596156",
+      "type": "tvSeries",
+      "primaryTitle": "Talamasca: The Secret Order",
+      "originalTitle": "Talamasca: The Secret Order",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BN2NiMGI3ZDEtNWU3ZC00ZmFhLWJiNDgtOTNmM2FkNDFkMDljXkEyXkFqcGc@._V1_.jpg",
+        "width": 1841,
+        "height": 2761
+      },
+      "startYear": 2025,
+      "genres": ["Drama", "Fantasy", "Sci-Fi", "Thriller"],
+      "rating": { "aggregateRating": 6.6, "voteCount": 3134 },
+      "plot": "Follows a secretive society which tracks supernatural beings like witches, vampires, and werewolves."
+    },
+    {
+      "id": "tt6604188",
+      "type": "movie",
+      "primaryTitle": "Tron: Ares",
+      "originalTitle": "Tron: Ares",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYzk0NjE4NzYtZjc5Ni00MTkxLTgyY2QtZjliOTA5N2U2YzM1XkEyXkFqcGc@._V1_.jpg",
+        "width": 2025,
+        "height": 3000
+      },
+      "startYear": 2025,
+      "runtimeSeconds": 7140,
+      "genres": ["Action", "Adventure", "Sci-Fi"],
+      "rating": { "aggregateRating": 6.4, "voteCount": 44342 },
+      "plot": "A highly sophisticated program, Ares, is sent from the digital world into the real world on a dangerous mission."
+    },
+    {
+      "id": "tt4354880",
+      "type": "tvSeries",
+      "primaryTitle": "Mr. Mercedes",
+      "originalTitle": "Mr. Mercedes",
+      "primaryImage": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNTJhODZmMjgtYzJmOS00YWE1LWE1OTUtM2UzZTE0NTczZWJlXkEyXkFqcGc@._V1_.jpg",
+        "width": 810,
+        "height": 1200
+      },
+      "startYear": 2017,
+      "endYear": 2019,
+      "runtimeSeconds": 3600,
+      "genres": ["Crime", "Drama", "Mystery", "Sci-Fi", "Thriller"],
+      "rating": { "aggregateRating": 7.7, "voteCount": 31976 },
+      "plot": "A demented killer taunts a retired police detective with a series of lurid letters and emails, forcing the ex-cop to undertake a private, and potentially felonious, crusade to bring the killer to justice before he can strike again."
+    }
+  ],
+  "totalCount": 2385280,
+  "nextPageToken": "eyJlc1Rva2VuIjpbIjUwIiwiNTAiLCJ0dDQzNTQ4ODAiXSwiZmlsdGVyIjoie1wiY29uc3RyYWludHNcIjp7XCJ0aXRsZVR5cGVDb25zdHJhaW50XCI6e1wiYW55VGl0bGVUeXBlSWRzXCI6W1wibW92aWVcIixcInR2U2VyaWVzXCIsXCJ0dk1pbmlTZXJpZXNcIixcInR2TW92aWVcIixcInR2U3BlY2lhbFwiLFwic2hvcnRcIixcInR2U3BlY2lhbFwiXX19LFwibGFuZ3VhZ2VcIjpcImVuLVVTXCIsXCJzb3J0XCI6e1wic29ydEJ5XCI6XCJQT1BVTEFSSVRZXCIsXCJzb3J0T3JkZXJcIjpcIkFTQ1wifSxcInJlc3VsdEluZGV4XCI6NDl9In0="
+}

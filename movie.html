@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Detail – F Nights</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="fnav">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" style="text-decoration:none;">
+          <span class="brand-f">F</span><span class="brand-nights">NIGHTS</span>
+        </a>
+      </div>
+      <div class="nav-tabs">
+        <a href="index.html" class="tab">🎬 Movies</a>
+        <a href="upcoming.html" class="tab">🔮 Upcoming + Predict</a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="detailRoot" class="detail-root">
+    <div class="loader">
+      <div class="spinner"></div>
+      <p>Fetching movie data…</p>
+    </div>
+  </div>
+
+  <script src="predict.js"></script>
+  <script src="movie.js"></script>
+</body>
+</html>
