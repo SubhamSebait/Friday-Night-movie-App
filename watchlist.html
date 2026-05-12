@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Watchlist – F Nights</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ── Watchlist Page ── */
+    .wl-page {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 100px 24px 60px;
+    }
+
+    .wl-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .wl-title-block h1 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(36px, 6vw, 56px);
+      color: #fff;
+      letter-spacing: 2px;
+      line-height: 1;
+      margin: 0 0 6px;
+    }
+
+    .wl-title-block p {
+      color: #555;
+      font-size: 14px;
+      font-family: "DM Sans", sans-serif;
+    }
+
+    /* Controls bar */
+    .wl-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .wl-select {
+      appearance: none;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      color: #ccc;
+      font-family: "DM Sans", sans-serif;
+      font-size: 13px;
+      padding: 9px 36px 9px 14px;
+      cursor: pointer;
+      outline: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23555' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      transition: border-color 0.2s;
+    }
+
+    .wl-select:focus { border-color: rgba(229,9,20,0.4); }
+
+    .wl-order-btn {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      color: #aaa;
+      font-size: 14px;
+      width: 38px;
+      height: 38px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+
+    .wl-order-btn:hover {
+      border-color: rgba(229,9,20,0.4);
+      color: #fff;
+    }
+
+    .wl-count-badge {
+      background: rgba(229,9,20,0.15);
+      border: 1px solid rgba(229,9,20,0.25);
+      color: #e50914;
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Genre filter pills */
+    .wl-genre-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .genre-pill-btn {
+      padding: 6px 14px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 20px;
+      color: #888;
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .genre-pill-btn:hover {
+      border-color: rgba(229,9,20,0.3);
+      color: #ccc;
+    }
+
+    .genre-pill-btn.active {
+      background: rgba(229,9,20,0.15);
+      border-color: rgba(229,9,20,0.4);
+      color: #fff;
+    }
+
+    /* Grid */
+    .wl-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 20px;
+    }
+
+    .wl-card {
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.25s;
+      position: relative;
+      group: true;
+    }
+
+    .wl-card:hover {
+      border-color: rgba(229,9,20,0.3);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.5);
+    }
+
+    .wl-poster {
+      aspect-ratio: 2/3;
+      position: relative;
+      overflow: hidden;
+      background: #0e0e0e;
+    }
+
+    .wl-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    .wl-card:hover .wl-poster img { transform: scale(1.05); }
+
+    .wl-remove-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 28px;
+      height: 28px;
+      background: rgba(0,0,0,0.7);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 50%;
+      color: #888;
+      font-size: 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: all 0.2s;
+      z-index: 10;
+      backdrop-filter: blur(4px);
+    }
+
+    .wl-card:hover .wl-remove-btn { opacity: 1; }
+    .wl-remove-btn:hover { background: rgba(229,9,20,0.7); border-color: #e50914; color: #fff; }
+
+    .wl-rating-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(0,0,0,0.75);
+      backdrop-filter: blur(6px);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: #f5c518;
+    }
+
+    .wl-info {
+      padding: 12px;
+    }
+
+    .wl-card-title {
+      font-family: "DM Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      color: #ddd;
+      margin: 0 0 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .wl-card-meta {
+      font-size: 11px;
+      color: #555;
+      font-family: "DM Sans", sans-serif;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .wl-card-genres {
+      font-size: 11px;
+      color: #444;
+      font-family: "DM Sans", sans-serif;
+      margin-top: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Empty state */
+    .wl-empty {
+      text-align: center;
+      padding: 80px 20px;
+      color: #444;
+    }
+
+    .wl-empty-icon {
+      font-size: 56px;
+      margin-bottom: 16px;
+      filter: grayscale(1);
+    }
+
+    .wl-empty h3 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 28px;
+      color: #333;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .wl-empty p {
+      font-family: "DM Sans", sans-serif;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .wl-empty a {
+      display: inline-block;
+      padding: 12px 28px;
+      background: #e50914;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+
+    .wl-empty a:hover { background: #c1070f; }
+
+    /* Skeleton */
+    .wl-skeleton {
+      background: linear-gradient(90deg, #111 25%, #1a1a1a 50%, #111 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s infinite;
+      border-radius: 12px;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+
+    .wl-skeleton-card { height: 280px; }
+
+    /* Login prompt */
+    .wl-login-prompt {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .wl-login-prompt h2 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 36px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .wl-login-prompt p {
+      color: #555;
+      font-family: "DM Sans", sans-serif;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .wl-login-prompt a {
+      display: inline-block;
+      padding: 13px 32px;
+      background: #e50914;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<script src="auth.js"></script>
+<body>
+  <nav class="fnav">
+    <div class="nav-inner">
+      <div class="brand">
+        <a href="index.html" style="text-decoration:none">
+          <span class="brand-f">F</span><span class="brand-nights">NIGHTS</span>
+        </a>
+      </div>
+      <div class="nav-tabs">
+        <a href="index.html" class="tab">Movies</a>
+        <a href="upcoming.html" class="tab">Upcoming + Predict</a>
+        <a href="watchlist.html" class="tab active">Watchlist</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wl-page">
+    <div id="wlRoot"></div>
+  </div>
+
+  <script>
+    const root = document.getElementById("wlRoot");
+    root.innerHTML = '<div class="wl-grid">' + Array(8).fill('<div class="wl-skeleton wl-skeleton-card"></div>').join("") + '</div>';
+
+
+    if (!Auth.isLoggedIn()) {
+      root.innerHTML = `
+        <div class="wl-login-prompt">
+          <h2>Sign in to see your Watchlist</h2>
+          <p>Save movies and shows to watch later. Pick up where you left off, any time.</p>
+          <a href="login.html">Sign In / Create Account</a>
+        </div>`;
+    } else {
+      let currentSort  = "addedAt";
+      let currentOrder = "desc";
+      let currentGenre = "";
+      let allItems     = [];
+      let allGenres    = [];
+
+      async function loadWatchlist() {
+        try {
+          allItems  = await WatchlistAPI.getAll(currentSort, currentOrder, currentGenre);
+          const gd  = await WatchlistAPI.getGenres();
+          allGenres = gd.genres;
+          render();
+        } catch (err) {
+          root.innerHTML = `<div style="color:#666;padding:60px 0;text-align:center;font-family:'DM Sans',sans-serif">
+            Failed to load watchlist: ${err.message}
+          </div>`;
+        }
+      }
+
+      function render() {
+        const user = Auth.getUser();
+        const name = user?.name || user?.email?.split("@")[0] || "Your";
+
+        root.innerHTML = `
+          <div class="wl-header">
+            <div class="wl-title-block">
+              <h1>Watchlist</h1>
+              <p>${name}'s saved titles</p>
+            </div>
+            <div class="wl-controls">
+              <span class="wl-count-badge">${allItems.length} title${allItems.length !== 1 ? "s" : ""}</span>
+              <select class="wl-select" id="sortSelect" onchange="onSortChange(this.value)">
+                <option value="addedAt"     ${currentSort==="addedAt"?"selected":""}>Date Added</option>
+                <option value="rating"      ${currentSort==="rating"?"selected":""}>Rating</option>
+                <option value="primaryTitle"${currentSort==="primaryTitle"?"selected":""}>Title (A–Z)</option>
+                <option value="startYear"   ${currentSort==="startYear"?"selected":""}>Year</option>
+              </select>
+              <button class="wl-order-btn" id="orderBtn" onclick="toggleOrder()" title="${currentOrder==="desc"?"Descending":"Ascending"}">
+                ${currentOrder === "desc" ? "↓" : "↑"}
+              </button>
+            </div>
+          </div>
+
+          ${allGenres.length > 1 ? `
+          <div class="wl-genre-pills">
+            <button class="genre-pill-btn ${!currentGenre?"active":""}" onclick="setGenre('')">All</button>
+            ${allGenres.map(g => `
+              <button class="genre-pill-btn ${currentGenre===g?"active":""}" onclick="setGenre('${g}')">${g}</button>
+            `).join("")}
+          </div>` : ""}
+
+          ${allItems.length === 0
+            ? `<div class="wl-empty">
+                <div class="wl-empty-icon">📽</div>
+                <h3>${currentGenre ? `No ${currentGenre} titles saved` : "Your watchlist is empty"}</h3>
+                <p>${currentGenre ? "Try a different genre filter." : "Browse movies and add them to your watchlist."}</p>
+                ${!currentGenre ? `<a href="index.html">Browse Titles</a>` : ""}
+              </div>`
+            : `<div class="wl-grid">
+                ${allItems.map(buildCard).join("")}
+              </div>`
+          }
+        `;
+      }
+
+      function buildCard(item) {
+        const ratingColor = r => {
+          if (!r) return "#888";
+          if (r >= 7.5) return "#f5c518";
+          if (r >= 6)   return "#a8c56e";
+          if (r >= 5)   return "#e8a838";
+          return "#e05252";
+        };
+        const img    = item.posterUrl || "";
+        const title  = item.primaryTitle || "Unknown";
+        const rating = item.rating || 0;
+        const year   = item.startYear || "";
+        const genres = (item.genres || []).slice(0, 2).join(" · ");
+        const url    = `movie.html?id=${encodeURIComponent(item.imdbId)}`;
+
+        return `
+          <div class="wl-card" onclick="window.location='${url}'">
+            <div class="wl-poster">
+              <img src="${img}" alt="${title}" loading="lazy"
+                   onerror="this.onerror=null;this.src='https://via.placeholder.com/300x450/1a1a1a/333?text=No+Image'">
+              <button class="wl-remove-btn" onclick="removeItem(event,'${item.imdbId}')" title="Remove">✕</button>
+              ${rating ? `<div class="wl-rating-badge" style="color:${ratingColor(rating)}">★ ${rating}</div>` : ""}
+            </div>
+            <div class="wl-info">
+              <div class="wl-card-title" title="${title}">${title}</div>
+              <div class="wl-card-meta">
+                <span>${year}</span>
+                <span>${item.type || ""}</span>
+              </div>
+              ${genres ? `<div class="wl-card-genres">${genres}</div>` : ""}
+            </div>
+          </div>`;
+      }
+
+      async function removeItem(e, imdbId) {
+        e.stopPropagation();
+        e.preventDefault();
+        try {
+          await WatchlistAPI.remove(imdbId);
+          showToast("Removed from watchlist", "info");
+          loadWatchlist();
+        } catch (err) {
+          showToast(err.message, "error");
+        }
+      }
+
+      function onSortChange(val) {
+        currentSort = val;
+        loadWatchlist();
+      }
+
+      function toggleOrder() {
+        currentOrder = currentOrder === "desc" ? "asc" : "desc";
+        loadWatchlist();
+      }
+
+      function setGenre(g) {
+        currentGenre = g;
+        loadWatchlist();
+      }
+
+      // Expose to HTML onclick
+      window.removeItem = removeItem;
+      window.onSortChange = onSortChange;
+      window.toggleOrder = toggleOrder;
+      window.setGenre = setGenre;
+
+      loadWatchlist();
+    }
+  </script>
+</body>
+</html>

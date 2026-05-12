@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In – F Nights</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ── Login Page Styles ── */
+    .login-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: #0a0a0a;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .login-bg {
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 20% 10%, rgba(229,9,20,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 80% 90%, rgba(245,197,24,0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .login-bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+
+    .login-card {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      background: rgba(14,14,14,0.95);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 16px;
+      padding: 48px 40px 40px;
+      backdrop-filter: blur(20px);
+      box-shadow:
+        0 0 0 1px rgba(229,9,20,0.08),
+        0 40px 80px rgba(0,0,0,0.6),
+        0 0 60px rgba(229,9,20,0.04);
+    }
+
+    .login-brand {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .login-brand .brand-f {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 44px;
+      color: #e50914;
+      letter-spacing: -1px;
+    }
+
+    .login-brand .brand-nights {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 44px;
+      color: #fff;
+      letter-spacing: 3px;
+    }
+
+    .login-brand p {
+      color: #555;
+      font-size: 13px;
+      margin-top: 6px;
+      font-family: "DM Sans", sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    /* Tabs */
+    .auth-tabs {
+      display: flex;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 4px;
+      margin-bottom: 32px;
+      gap: 4px;
+    }
+
+    .auth-tab {
+      flex: 1;
+      padding: 10px;
+      background: none;
+      border: none;
+      border-radius: 7px;
+      color: #555;
+      font-family: "DM Sans", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .auth-tab.active {
+      background: rgba(229,9,20,0.15);
+      color: #fff;
+      border: 1px solid rgba(229,9,20,0.3);
+    }
+
+    /* Form */
+    .auth-form { display: none; }
+    .auth-form.active { display: block; }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: #666;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 13px 16px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+      color: #fff;
+      font-family: "DM Sans", sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s;
+      box-sizing: border-box;
+    }
+
+    .form-group input:focus {
+      border-color: rgba(229,9,20,0.5);
+      background: rgba(229,9,20,0.04);
+      box-shadow: 0 0 0 3px rgba(229,9,20,0.08);
+    }
+
+    .form-group input::placeholder { color: #333; }
+
+    .auth-submit {
+      width: 100%;
+      padding: 14px;
+      background: #e50914;
+      border: none;
+      border-radius: 10px;
+      color: #fff;
+      font-family: "DM Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: all 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .auth-submit:hover {
+      background: #c1070f;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(229,9,20,0.35);
+    }
+
+    .auth-submit:active { transform: translateY(0); }
+
+    .auth-submit:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .auth-submit .btn-spinner {
+      display: none;
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255,255,255,0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin: 0 auto;
+    }
+
+    .auth-submit.loading .btn-text { display: none; }
+    .auth-submit.loading .btn-spinner { display: block; }
+
+    .auth-error {
+      background: rgba(229,9,20,0.1);
+      border: 1px solid rgba(229,9,20,0.25);
+      border-radius: 8px;
+      padding: 10px 14px;
+      color: #ff6b6b;
+      font-family: "DM Sans", sans-serif;
+      font-size: 13px;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .auth-error.visible { display: block; }
+
+    .auth-success {
+      background: rgba(76,175,80,0.1);
+      border: 1px solid rgba(76,175,80,0.25);
+      border-radius: 8px;
+      padding: 10px 14px;
+      color: #81c784;
+      font-family: "DM Sans", sans-serif;
+      font-size: 13px;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .auth-success.visible { display: block; }
+
+    .auth-footer-note {
+      text-align: center;
+      color: #444;
+      font-size: 12px;
+      font-family: "DM Sans", sans-serif;
+      margin-top: 24px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Password toggle */
+    .pw-wrap {
+      position: relative;
+    }
+    .pw-wrap input { padding-right: 44px; }
+    .pw-toggle {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: #444;
+      cursor: pointer;
+      padding: 4px;
+      font-size: 16px;
+      transition: color 0.2s;
+    }
+    .pw-toggle:hover { color: #888; }
+
+    /* Strength bar */
+    .pw-strength {
+      margin-top: 6px;
+      display: flex;
+      gap: 4px;
+    }
+    .pw-strength-bar {
+      flex: 1;
+      height: 3px;
+      border-radius: 2px;
+      background: #1e1e1e;
+      transition: background 0.3s;
+    }
+    .pw-strength-label {
+      font-size: 11px;
+      color: #444;
+      margin-top: 4px;
+      text-align: right;
+      font-family: "DM Sans", sans-serif;
+    }
+  </style>
+</head>
+<script src="auth.js"></script>
+<body>
+  <div class="login-bg"></div>
+  <div class="login-bg-grid"></div>
+
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-brand">
+        <div>
+          <span class="brand-f">F</span><span class="brand-nights">NIGHTS</span>
+        </div>
+        <p>Your personal film universe</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" onclick="switchTab('login', this)">Sign In</button>
+        <button class="auth-tab" onclick="switchTab('register', this)">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="auth-form active" id="loginForm">
+        <div class="auth-error" id="loginError"></div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="loginPassword" placeholder="••••••••" autocomplete="current-password" required />
+            <button type="button" class="pw-toggle" onclick="togglePw('loginPassword', this)">👁</button>
+          </div>
+        </div>
+        <button type="submit" class="auth-submit" id="loginBtn">
+          <span class="btn-text">Sign In</span>
+          <span class="btn-spinner"></span>
+        </button>
+      </form>
+
+      <!-- Register Form -->
+      <form class="auth-form" id="registerForm">
+        <div class="auth-error" id="registerError"></div>
+        <div class="auth-success" id="registerSuccess"></div>
+        <div class="form-group">
+          <label>Name (optional)</label>
+          <input type="text" id="regName" placeholder="Your name" autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="regEmail" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="regPassword" placeholder="Min 6 characters"
+                   autocomplete="new-password" required oninput="checkStrength(this)" />
+            <button type="button" class="pw-toggle" onclick="togglePw('regPassword', this)">👁</button>
+          </div>
+          <div class="pw-strength" id="pwStrengthBars">
+            <div class="pw-strength-bar" id="bar1"></div>
+            <div class="pw-strength-bar" id="bar2"></div>
+            <div class="pw-strength-bar" id="bar3"></div>
+            <div class="pw-strength-bar" id="bar4"></div>
+          </div>
+          <div class="pw-strength-label" id="pwLabel"></div>
+        </div>
+        <button type="submit" class="auth-submit" id="registerBtn">
+          <span class="btn-text">Create Account</span>
+          <span class="btn-spinner"></span>
+        </button>
+      </form>
+
+      <div class="auth-footer-note">
+        By continuing, you agree to F Nights' terms &amp; privacy policy.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Redirect if already logged in
+    if (Auth.isLoggedIn()) {
+      const ret = sessionStorage.getItem("fn_return");
+      sessionStorage.removeItem("fn_return");
+      window.location.href = ret || "index.html";
+    }
+
+    function switchTab(tab, btn) {
+      document.querySelectorAll(".auth-tab").forEach(t => t.classList.remove("active"));
+      document.querySelectorAll(".auth-form").forEach(f => f.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById(tab === "login" ? "loginForm" : "registerForm").classList.add("active");
+    }
+
+    function setError(id, msg) {
+      const el = document.getElementById(id);
+      el.textContent = msg;
+      el.classList.toggle("visible", !!msg);
+    }
+
+    function setLoading(btnId, loading) {
+      const btn = document.getElementById(btnId);
+      btn.disabled = loading;
+      btn.classList.toggle("loading", loading);
+    }
+
+    function togglePw(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const show = input.type === "password";
+      input.type = show ? "text" : "password";
+      btn.style.opacity = show ? "1" : "0.5";
+    }
+
+    function checkStrength(input) {
+      const v = input.value;
+      let score = 0;
+      if (v.length >= 6)  score++;
+      if (v.length >= 10) score++;
+      if (/[A-Z]/.test(v) && /[a-z]/.test(v)) score++;
+      if (/[^A-Za-z0-9]/.test(v) || /\d/.test(v)) score++;
+
+      const colors = ["#e50914","#e8a838","#a8c56e","#4caf50"];
+      const labels = ["Weak","Fair","Good","Strong"];
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById(`bar${i}`).style.background =
+          i <= score ? colors[score - 1] : "#1e1e1e";
+      }
+      document.getElementById("pwLabel").textContent = v.length ? labels[score - 1] || "" : "";
+      document.getElementById("pwLabel").style.color = colors[score - 1] || "#444";
+    }
+
+    // Login
+    document.getElementById("loginForm").addEventListener("submit", async e => {
+      e.preventDefault();
+      setError("loginError", "");
+      setLoading("loginBtn", true);
+      try {
+        await Auth.login(
+          document.getElementById("loginEmail").value,
+          document.getElementById("loginPassword").value
+        );
+        const ret = sessionStorage.getItem("fn_return");
+        sessionStorage.removeItem("fn_return");
+        window.location.href = ret || "index.html";
+      } catch (err) {
+        setError("loginError", err.message);
+      } finally {
+        setLoading("loginBtn", false);
+      }
+    });
+
+    // Register
+    document.getElementById("registerForm").addEventListener("submit", async e => {
+      e.preventDefault();
+      setError("registerError", "");
+      setLoading("registerBtn", true);
+      try {
+        await Auth.register(
+          document.getElementById("regEmail").value,
+          document.getElementById("regPassword").value,
+          document.getElementById("regName").value
+        );
+        const ret = sessionStorage.getItem("fn_return");
+        sessionStorage.removeItem("fn_return");
+        window.location.href = ret || "index.html";
+      } catch (err) {
+        setError("registerError", err.message);
+      } finally {
+        setLoading("registerBtn", false);
+      }
+    });
+  </script>
+</body>
+</html>
